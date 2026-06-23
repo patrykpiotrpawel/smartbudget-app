@@ -1,0 +1,129 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; background: #f0f4f8; color: #1a1a1a; }
+
+/* ===== LOGOWANIE ===== */
+.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #1F4E79 0%, #2E75B6 100%); padding: 20px; }
+.login-card { background: #fff; border-radius: 16px; padding: 40px; width: 100%; max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+.logo { font-size: 28px; font-weight: bold; color: #1F4E79; text-align: center; margin-bottom: 6px; }
+.podtytul { text-align: center; color: #777; font-size: 13px; margin-bottom: 24px; }
+.login-card form { display: flex; flex-direction: column; gap: 12px; }
+.login-card input { padding: 12px 14px; border: 1px solid #ccc; border-radius: 8px; font-size: 14px; }
+.login-card input:focus { outline: none; border-color: #2E75B6; }
+.login-card button[type=submit] { padding: 12px; background: #1F4E79; color: #fff; border: none;
+  border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.login-card button[type=submit]:hover { background: #2E75B6; }
+.blad { background: #fde8e8; color: #c0392b; padding: 10px; border-radius: 8px; font-size: 13px; text-align: center; }
+.demo-konta { margin-top: 24px; border-top: 1px solid #eee; padding-top: 16px; }
+.demo-konta p { font-size: 12px; color: #777; margin-bottom: 8px; }
+.demo-konta button { display: block; width: 100%; margin-bottom: 6px; padding: 8px; background: #eaf1fb;
+  border: 1px solid #cfe0f5; border-radius: 6px; color: #1F4E79; cursor: pointer; font-size: 13px; }
+.demo-konta button:hover { background: #d6e4f7; }
+
+/* ===== APP ===== */
+.app { min-height: 100vh; }
+.topbar { background: #1F4E79; color: #fff; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+.logo-mini { font-size: 20px; font-weight: bold; }
+.user-box { display: flex; align-items: center; gap: 14px; font-size: 14px; }
+.user-box button { background: rgba(255,255,255,0.2); color: #fff; border: none; padding: 7px 14px; border-radius: 6px; cursor: pointer; }
+.user-box button:hover { background: rgba(255,255,255,0.3); }
+.tabs { background: #fff; padding: 0 24px; display: flex; gap: 4px; border-bottom: 1px solid #e0e0e0; }
+.tabs button { background: none; border: none; padding: 14px 20px; font-size: 14px; cursor: pointer; color: #555; border-bottom: 3px solid transparent; }
+.tabs button.aktywna { color: #1F4E79; border-bottom-color: #2E75B6; font-weight: 600; }
+.content { max-width: 900px; margin: 0 auto; padding: 28px 24px; }
+.content h2 { color: #1F4E79; margin-bottom: 18px; }
+.content h3 { color: #2E75B6; margin: 20px 0 12px; }
+.pusto { color: #999; font-style: italic; }
+
+/* ===== BUDZET ===== */
+.karty { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.karta { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.karta-naglowek { display: flex; justify-content: space-between; margin-bottom: 10px; font-size: 14px; }
+.pasek { height: 10px; background: #eef2f6; border-radius: 5px; overflow: hidden; }
+.pasek-fill { height: 100%; background: #2E75B6; transition: width 0.3s; }
+.pasek-fill.alarm { background: #e74c3c; }
+.proc { font-size: 12px; color: #777; margin-top: 6px; }
+.proc.alarm-txt { color: #e74c3c; font-weight: 600; }
+
+/* ===== TABELE / FORMULARZE ===== */
+.form-poziomy { display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap; }
+.form-poziomy select, .form-poziomy input { padding: 9px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+.form-poziomy input { flex: 1; min-width: 120px; }
+.form-poziomy button { padding: 9px 18px; background: #1F4E79; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+.form-poziomy button:hover { background: #2E75B6; }
+.tabela { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.tabela th { background: #1F4E79; color: #fff; padding: 11px 14px; text-align: left; font-size: 13px; }
+.tabela td { padding: 10px 14px; border-bottom: 1px solid #eef2f6; font-size: 14px; }
+.tabela tr:last-child td { border-bottom: none; }
+.kwota { font-weight: 600; color: #1F4E79; }
+
+/* ===== ROLE ===== */
+.rola { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.rola-WLASCICIEL { background: #d5f4e6; color: #0f6e56; }
+.rola-DOROSLY { background: #dbeafe; color: #1e40af; }
+.rola-OBSERWATOR { background: #f3f4f6; color: #6b7280; }
+.zapros-box { margin-top: 24px; background: #fff; padding: 18px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.komunikat { margin-top: 10px; padding: 10px; background: #d5f4e6; color: #0f6e56; border-radius: 6px; font-size: 13px; }
+.info-rola { margin-top: 16px; padding: 12px; background: #fef3cd; color: #856404; border-radius: 8px; font-size: 14px; }
+
+/* ===== ROZBUDOWA: linki auth ===== */
+.linki { display: flex; justify-content: space-between; margin-top: 14px; }
+.linki a { color: #2E75B6; font-size: 13px; cursor: pointer; text-decoration: none; }
+.linki a:hover { text-decoration: underline; }
+.form-tytul { color: #1F4E79; font-size: 17px; margin-bottom: 14px; text-align: center; }
+.info-demo { background: #fff8e1; border: 1px solid #ffe082; padding: 10px; border-radius: 6px; font-size: 12px; margin-bottom: 10px; word-break: break-all; }
+.info-demo code { color: #1F4E79; font-weight: 600; }
+
+/* ===== STATYSTYKI ===== */
+.staty { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.stat-karta { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: flex; flex-direction: column; gap: 6px; border-left: 4px solid #2E75B6; }
+.stat-karta span { font-size: 12px; color: #777; }
+.stat-karta strong { font-size: 22px; color: #1F4E79; }
+.stat-karta.przychody { border-left-color: #27ae60; }
+.stat-karta.przychody strong { color: #27ae60; }
+.stat-karta.wydatki { border-left-color: #e74c3c; }
+.stat-karta.wydatki strong { color: #e74c3c; }
+.stat-karta.saldo-plus { border-left-color: #27ae60; }
+.stat-karta.saldo-minus { border-left-color: #e74c3c; }
+.stat-karta.prognoza { border-left-color: #8e44ad; }
+.stat-karta.prognoza strong { color: #8e44ad; }
+
+/* ===== WYKRES SLUPKOWY ===== */
+.wykres-slupkowy { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.slupek-wiersz { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.slupek-label { width: 90px; font-size: 13px; color: #555; }
+.slupek-tor { flex: 1; background: #eef2f6; border-radius: 5px; height: 22px; position: relative; }
+.slupek-fill { height: 100%; background: linear-gradient(90deg, #2E75B6, #1F4E79); border-radius: 5px; transition: width 0.4s; }
+.slupek-kwota { width: 90px; text-align: right; font-size: 13px; font-weight: 600; color: #1F4E79; }
+
+/* ===== WYKRES PODWOJNY (raport AI) ===== */
+.wykres-podwojny { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.slupek-grupa { margin-bottom: 16px; }
+.slupek-grupa .slupek-label { width: auto; margin-bottom: 6px; font-weight: 600; }
+.slupek-pair { display: flex; flex-direction: column; gap: 4px; }
+.slupek-pair .slupek-tor { display: flex; align-items: center; }
+.slupek-pair .slupek-tor span { position: absolute; right: 8px; font-size: 11px; font-weight: 600; color: #333; }
+.slupek-fill.obecnie { background: linear-gradient(90deg, #5dade2, #2E75B6); }
+.slupek-fill.prognoza { background: linear-gradient(90deg, #bb8fce, #8e44ad); }
+.legenda { display: flex; gap: 16px; margin-top: 10px; font-size: 12px; }
+.leg { display: flex; align-items: center; gap: 6px; }
+.leg::before { content: ''; width: 14px; height: 14px; border-radius: 3px; }
+.leg.obecnie::before { background: #2E75B6; }
+.leg.prognoza::before { background: #8e44ad; }
+
+/* ===== WNIOSKI AI ===== */
+.wnioski { background: #fff; border-radius: 12px; padding: 18px 18px 18px 36px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.wnioski li { margin-bottom: 8px; font-size: 14px; color: #333; line-height: 1.5; }
+.opis-modul { color: #777; font-size: 13px; margin-bottom: 14px; }
+.model-info { margin-top: 12px; font-size: 11px; color: #999; font-style: italic; }
+.btn-pdf { background: #8e44ad !important; }
+.btn-pdf:hover { background: #7d3c98 !important; }
+
+/* ===== TYPY TRANSAKCJI ===== */
+.typ { padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+.typ-wydatek { background: #fde8e8; color: #c0392b; }
+.typ-przychod { background: #d5f4e6; color: #0f6e56; }
+.kwota.plus { color: #27ae60; }
+.usun-btn { background: none; border: none; color: #c0392b; cursor: pointer; font-size: 14px; padding: 2px 6px; }
+.usun-btn:hover { background: #fde8e8; border-radius: 4px; }
